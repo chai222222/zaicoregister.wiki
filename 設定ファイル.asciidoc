@@ -18,6 +18,12 @@ jangetterのカラム(-g での出力されるdata.json)とzaico api のカラ�
 値の変換方法。キーはjangetterのカラム名<br>
   - fileToBase64<br>
 値をファイル名とみなし、base64エンコードする。
+- replaceValue<br>
+各API呼び出し時に、値置き換えする値。updateのみ有効。
+キーに指定された値を、配列の中に定義された正規表現定義と置き換え後の値で置き換える。置き換え後の値では ```${key}``` 形式で元データの値を参照できる。
+- assignValue<br>
+各API呼び出し時に、値設定する値。add, updateのみ有効。
+キーに指定された値を、値で置き換える。値の特定の文字列部分には、```${key}``` 形式で元データの値を参照できる。
 - initialValue<br>
 各API呼び出し時に、デフォルトで設定する値。add, updateのみ有効。
 基本的には zaico api のカラムで作成すると良い。
